@@ -1,0 +1,14 @@
+# Train/val/test sets
+path: datasets  # dataset root dir
+train: train/images  # train images (relative to 'path')
+val: val/images  # val images (relative to 'path')
+test: test/images  # test images (optional)
+
+# Classes
+names:
+  0: flood
+  1: deforestation
+  2: wildfire
+  3: heat_island
+  4: urban_development
+  5: vegetation_health

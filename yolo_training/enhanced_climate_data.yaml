@@ -1,0 +1,40 @@
+# Enhanced Live Climate Risk Dataset
+path: C:\Users\astro\EnviroVision\yolo_training\live_datasets
+train: train/images
+val: val/images
+test: test/images
+
+# Classes
+nc: 3
+names:
+  0: wildfire
+  1: deforestation
+  2: flood
+
+# Dataset metadata
+data_sources:
+  wildfire:
+    - NASA Earth Observatory
+    - USGS Wildfire Data
+    - Open satellite imagery
+    - Public wildfire databases
+  deforestation:
+    - Global Forest Watch
+    - Amazon deforestation monitoring
+    - Satellite forest change detection
+    - Open forest datasets
+  flood:
+    - USGS Water Data Services
+    - Sentinel-1 SAR flood mapping
+    - Hurricane and flood imagery
+    - Disaster response datasets
+
+collection_date: 2025-10-17T18:33:49.022512
+image_resolution: 640x640
+annotation_format: YOLO
+coordinate_system: normalized
+
+# Training recommendations
+recommended_epochs: 100
+recommended_batch_size: 16
+recommended_learning_rate: 0.001

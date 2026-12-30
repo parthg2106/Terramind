@@ -1,0 +1,28 @@
+# Live Climate Risk Dataset
+path: C:\Users\astro\EnviroVision\yolo_training\live_datasets  # dataset root dir
+train: train/images  # train images (relative to 'path')
+val: val/images  # val images (relative to 'path')
+test: test/images  # test images (optional)
+
+# Classes
+names:
+  0: wildfire
+  1: deforestation
+  2: flood
+
+# Data collection info
+data_sources:
+  wildfire:
+    - NASA FIRMS (Fire Information for Resource Management System)
+    - MODIS/VIIRS active fire data
+    - Landsat burned area mapping
+  deforestation:
+    - Global Forest Watch
+    - Brazil PRODES data
+    - Sentinel-2 forest change detection
+  flood:
+    - USGS Water Data
+    - Sentinel-1 SAR flood mapping
+    - MODIS flood products
+
+last_updated: 2025-10-17T18:17:59.244587

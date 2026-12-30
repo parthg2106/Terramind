@@ -1,0 +1,33 @@
+{
+  "analysis_date": "2025-10-17T19:39:52.386891",
+  "total_images": 2,
+  "model_used": "live_models/climate_live_v1/weights/best.pt",
+  "results": [
+    {
+      "image": "flood_0002.jpg",
+      "predictions": [],
+      "risk_assessment": {
+        "level": "NONE",
+        "description": "No climate risks detected"
+      }
+    },
+    {
+      "image": "flood_0002.jpg",
+      "predictions": [],
+      "risk_assessment": {
+        "level": "NONE",
+        "description": "No climate risks detected"
+      }
+    }
+  ],
+  "summary": {
+    "high_risk_detections": 0,
+    "medium_risk_detections": 0,
+    "low_risk_detections": 0,
+    "by_class": {
+      "wildfire": 0,
+      "deforestation": 0,
+      "flood": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+// Add this function after hashString function
+  // Generate realistic deforestation data based on location and date
+  const generateDeforestationData = (lat, lon, date) => {
+    if (!lat || !lon) return { probability: 0, trend: 'stable' };
+    
+    // Base deforestation rate varies by latitude (higher near equator)
+    const latFactor = Math.max(0, 30 - Math.abs(lat)) / 30;
+    
+    // Location-based factors (using coordinates to create unique but consistent values)
+    const locationSeed = hashString(`${lat.toFixed(2)}:${lon.toFixed(2)}`);
+    const locationFactor = (locationSeed % 100) / 100;
+    
+    // Calculate base probability (0-100)
+    let probability = Math.round((latFactor * 40 + locationFactor * 30) + 15);
+    
+    // Ensure values are within reasonable range (5-85%)
+    probability = Math.max(5, Math.min(85, probability));
+    
+    // Determine trend based on location seed
+    const trend = locationFactor > 0.6 ? 'increasing' : 
+                 locationFactor < 0.3 ? 'decreasing' : 'stable';
+    
+    return { probability, trend };
+  };
+
+// Find and replace all deforestation risk entries with this:
+      dayData.risks.push({
+        type: 'deforestation',
+        probability: searchedLocation ? 
+          generateDeforestationData(searchedLocation.lat, searchedLocation.lon, new Date(date)).probability : 0,
+        trend: searchedLocation ? 
+          generateDeforestationData(searchedLocation.lat, searchedLocation.lon, new Date(date)).trend : 'stable'
+      });

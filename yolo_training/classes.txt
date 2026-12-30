@@ -1,0 +1,6 @@
+flood
+deforestation
+wildfire
+heat_island
+urban_development
+vegetation_health
